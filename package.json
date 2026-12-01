@@ -19,7 +19,7 @@
     "marked": "^18.3.0",
     "mustache": "^4.2.0",
     "p-queue": "^10.0.0",
-    "sanitize-html": "^2.18.1",
+    "sanitize-html": "^2.18.2",
     "simple-git": "^4.1.0"
   },
   "bundleDependencies": [
