@@ -20,7 +20,7 @@
     "mustache": "^4.2.0",
     "p-queue": "^10.0.0",
     "sanitize-html": "^2.19.0",
-    "simple-git": "^4.1.0"
+    "simple-git": "^4.3.0"
   },
   "bundleDependencies": [
     "@cliffy/command",
