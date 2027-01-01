@@ -30,7 +30,7 @@
     "@biomejs/biome": "^2.6.12",
     "@types/debug": "^4.1.13",
     "@types/deno": "^2.7.1",
-    "@types/hosted-git-info": "^3.0.5",
+    "@types/hosted-git-info": "^10.1.0",
     "@types/mustache": "^4.2.6",
     "@types/node": "^26.6.12",
     "@types/sanitize-html": "^2.16.2",
