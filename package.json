@@ -27,7 +27,7 @@
     "@cliffy/prompt"
   ],
   "devDependencies": {
-    "@biomejs/biome": "^2.6.9",
+    "@biomejs/biome": "^2.6.12",
     "@types/debug": "^4.1.13",
     "@types/deno": "^2.7.1",
     "@types/hosted-git-info": "^3.0.5",
